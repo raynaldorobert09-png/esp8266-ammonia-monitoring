@@ -151,9 +151,10 @@ development and the corrective actions taken.
 
 | Issue | Investigation / Action |
 |---|---|
-| MQTT communication failure | Check Wi-Fi connectivity and broker configuration |
-
+| MQTT communication failure | Check Wi-Fi connectivity and broker configuration 
 <img width="756" height="85" alt="Screenshot 2026-12-04 090353" src="https://github.com/user-attachments/assets/2035a6c4-c1a0-4e77-89cc-d13b0a6fc6f8" />
+|
+
 
 | Activated Sensors Overlapping | Check ID registered on sensors |
 
