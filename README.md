@@ -151,23 +151,14 @@ development and the corrective actions taken.
 
 | Issue | Investigation / Action |
 |---|---|
-| MQTT communication failure | Check Wi-Fi connectivity and broker configuration 
-<img width="756" height="85" alt="Screenshot 2026-12-04 090353" src="https://github.com/user-attachments/assets/2035a6c4-c1a0-4e77-89cc-d13b0a6fc6f8" />
-|
-
-
+| MQTT communication failure | Check Wi-Fi connectivity and broker configuration |
+| <img width="756" height="85" alt="Screenshot 2026-12-04 090353" src="https://github.com/user-attachments/assets/2035a6c4-c1a0-4e77-89cc-d13b0a6fc6f8" /> |
 | Activated Sensors Overlapping | Check ID registered on sensors |
-
-<img width="590" height="342" alt="Screenshot 2026-12-04 090110" src="https://github.com/user-attachments/assets/83582e58-f6b2-47a4-93f0-19a90ddf3e74" />
-
-
+| <img width="590" height="342" alt="Screenshot 2026-12-04 090110" src="https://github.com/user-attachments/assets/83582e58-f6b2-47a4-93f0-19a90ddf3e74" /> |
 | Incorrect sensor readings | Review sensor wiring and calibration parameters |
-
-<img width="749" height="348" alt="Screenshot 2026-12-04 092338" src="https://github.com/user-attachments/assets/74fd8a84-c211-4511-9bac-aa937539c2ce" />
-
+| <img width="749" height="348" alt="Screenshot 2026-12-04 092338" src="https://github.com/user-attachments/assets/74fd8a84-c211-4511-9bac-aa937539c2ce" /> |
 | Missing dashboard data | Verify MQTT topic and Home Assistant configuration |
-
-<img width="861" height="393" alt="image" src="https://github.com/user-attachments/assets/e4693ccb-1035-42e1-a0da-a0dba0f7edc1" />
+| <img width="861" height="393" alt="image" src="https://github.com/user-attachments/assets/e4693ccb-1035-42e1-a0da-a0dba0f7edc1" /> |
 
 
 ### Results
